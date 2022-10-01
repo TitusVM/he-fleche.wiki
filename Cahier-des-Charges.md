@@ -1,29 +1,24 @@
-# Qt-E
+# HE-Flèche
+Le but du projet HE-Flèche est de concevoir et développer une application .NET servant aux étudiants de la HE-Arc (Arc-Flèche heuheu). Cette application permettrait aux étudiants de gérer leur emploi du temps, leurs moyennes et autres fonctionnalités dans un seul endroit.
 
-Le but du projet est de concevoir et développer un défi lié à la précision des clicks de souris combinés aux touches du clavier. Il s’agit en effet d’un exercice de coordination motrice. Le joueur doit être capable de cliquer dans les objets et appuyer sur les touches adéquates pour passer le niveau dans un temps limité et une difficulté pré-définie. Un example se présente sur le site [https://aimtrainer.io/target-tracking](https://aimtrainer.io/target-tracking).
-
+# Cahier des charges
 ## Objectifs principaux
-
-- Interface dynamique
-    - Possibilité d’enregistrer les inputs
-- Suivi de la souris
-    - Vérifier que l’utilisateur appuie sur les endroits clés
-- Plusieurs niveaux
-    - Varient selon difficulté
-- Vérification clavier
-    - Vérifier que l’utilisateur appuie sur les bonnes touches aux bons moment et dans le bon ordre
+* Gestion d'emploi du temps
+    * Pouvoir ajouter des cours à des heures spécifiques (avec possibilité d'ajouter la salle et le Professeur qui donne le cours)
+* Programme pour calculer les moyennes des modules avec les spécifications du calcul des matières
+    * L'utilisateur doit rentrer les notes et les coefficients
 
 ## Objectifs secondaires
-
-- Créer, modifier et supprimer des niveaux en tant qu’utilisateur
-- Récupération de données
-    - Performance et analyse de développement joueur
+* Rating des cours
+    * Possibilité de générer un compte-rendu des évaluations pour le partage
+* Fonctionnalité calendrier pour gérer les rendus de projets et les contrôles/examens
 
 ## Objectifs évolutifs
+* Intégration depuis les sites officiels de la HE-Arc
+    * Emploi du temps depuis le site de l'intranet
+    * Calendrier des contrôles depuis l'intranet
+    * Notes depuis IS-Academia (Difficile)
 
-- Implémentation d’une bande de son
-    - Musiques qui collent avec les niveaux
-- Gamification
-    - Profile joueur
-    - XP
-    - Achievements
+
+
+
