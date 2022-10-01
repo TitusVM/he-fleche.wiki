@@ -8,13 +8,13 @@
 
 ## Analyse
 
-* [Cahier des charges](https://gitlab-etu.ing.he-arc.ch/isc/2021-22/niveau-2/2255-1-dotnet/projets/groupe-1/-/wikis/Cahier-des-Charges)
+* [Cahier des charges](Cahier-des-Charges)
 
 ## Maquettes
-* [Maquettes](https://gitlab-etu.ing.he-arc.ch/isc/2021-22/niveau-2/2255-1-dotnet/projets/groupe-1/-/wikis/Maquettes)
+* [Maquettes](Maquettes)
 
 ## Conception
-* [Conception](https://gitlab-etu.ing.he-arc.ch/isc/2021-22/niveau-2/2255-1-dotnet/projets/groupe-1/-/wikis/Conception)
+* [Conception](Conception)
 
 # Documentation
 [_net_HEFleche_Abele_Moreira_Tan.pdf](uploads/aa0fe2a1c25350fbb258543b05101ece/_net_HEFleche_Abele_Moreira_Tan.pdf)
